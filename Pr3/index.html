@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="World Trivia — a simple company website: trivia facts, categories, high scores and contacts. Practical work 3.">
+    <title>World Trivia</title>
+    <link rel="icon" href="img/globe.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+        <div class="logo">
+            <img src="img/globe.svg" alt="" width="36" height="36">
+            <span>World Trivia</span>
+        </div>
+        <nav aria-label="Main navigation">
+            <ul class="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trivia">Trivia</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#scores">Scores</a></li>
+                <li><a href="#subscribe">Subscribe</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <section id="home" class="section">
+            <h1>Welcome to World Trivia</h1>
+            <p>World Trivia is a small company that creates quizzes about geography, history, science and culture. Every day we publish new questions, interesting facts and puzzles for curious people all over the world.</p>
+            <p>Test your knowledge, compete with other players in the global ranking and learn something new every day!</p>
+        </section>
+
+        <section id="trivia" class="section">
+            <h2>Did you know?</h2>
+            <article class="trivia-item">
+                <img src="img/everest.svg" alt="Snowy peak of Mount Everest under a blue sky" width="150" height="100">
+                <div>
+                    <h3>The highest mountain</h3>
+                    <p>Mount Everest is 8,849 metres high and still grows by about 4 millimetres every year.</p>
+                </div>
+            </article>
+            <article class="trivia-item">
+                <img src="img/pyramids.svg" alt="The pyramids of Giza in the desert at sunset" width="150" height="100">
+                <div>
+                    <h3>An ancient wonder</h3>
+                    <p>The Great Pyramid of Giza was the tallest man-made structure in the world for almost 3,800 years.</p>
+                </div>
+            </article>
+            <article class="trivia-item">
+                <img src="img/ocean.svg" alt="A blue whale swimming in the ocean" width="150" height="100">
+                <div>
+                    <h3>The largest animal</h3>
+                    <p>The blue whale is the largest animal that has ever lived — its heart is as big as a small car.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="categories" class="section">
+            <h2>Categories</h2>
+            <ul class="category-list">
+                <li><a href="#trivia">Geography</a></li>
+                <li><a href="#trivia">History</a></li>
+                <li><a href="#trivia">Science</a></li>
+                <li><a href="#trivia">Animals</a></li>
+                <li><a href="#trivia">Art &amp; Culture</a></li>
+                <li><a href="#trivia">Sport</a></li>
+            </ul>
+        </section>
+
+        <section id="scores" class="section">
+            <h2>Top Scores</h2>
+            <div class="table-wrap">
+                <table>
+                    <caption class="visually-hidden">Top 5 players of World Trivia</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Rank</th>
+                            <th scope="col">Name</th>
+                            <th scope="col">Score</th>
+                            <th scope="col">Country</th>
+                            <th scope="col">Category</th>
+                            <th scope="col">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>1</td><td>Olena K.</td><td>980</td><td>Ukraine</td><td>Geography</td><td>2025-11-02</td></tr>
+                        <tr><td>2</td><td>John M.</td><td>945</td><td>USA</td><td>History</td><td>2025-10-28</td></tr>
+                        <tr><td>3</td><td>Anna S.</td><td>910</td><td>Poland</td><td>Science</td><td>2025-11-05</td></tr>
+                        <tr><td>4</td><td>Kenji T.</td><td>890</td><td>Japan</td><td>Animals</td><td>2025-10-30</td></tr>
+                        <tr><td>5</td><td>Marie D.</td><td>875</td><td>France</td><td>Art &amp; Culture</td><td>2025-11-01</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="subscribe" class="section">
+            <h2>Puzzle of the Day</h2>
+            <p>Get a new puzzle in your inbox every morning.</p>
+            <button class="subscribe-btn" type="button" aria-label="Subscribe to Puzzle of the Day">Subscribe</button>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Contact Us</h2>
+            <p>Have a question or an idea for a new quiz? Write to us and we will answer within 24 hours.</p>
+            <form class="contact-form" action="#" method="post">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+
+                <button type="submit">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2025 World Trivia. All rights reserved.</p>
+        <p><a href="../index.html">Back to the list of works</a></p>
+    </footer>
+</body>
+</html>
