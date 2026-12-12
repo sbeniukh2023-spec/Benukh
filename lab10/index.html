@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Лабораторна робота №10</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.5; }
+    h1 { color: #2c3e50; }
+    a { color: #2980b9; }
+    code { background: #f4f4f4; padding: 2px 5px; border-radius: 3px; }
+    .buttons { display: flex; gap: 10px; flex-wrap: wrap; margin: 16px 0; }
+    button { padding: 8px 16px; font-size: 15px; border: none; border-radius: 4px; background: #2980b9; color: #fff; cursor: pointer; }
+    button:hover { background: #1f6391; }
+    #output { background: #f4f4f4; border: 1px solid #ddd; border-radius: 4px; padding: 12px; min-height: 120px; font-family: Consolas, monospace; white-space: pre; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <p><a href="../index.html">← На головну</a></p>
+  <h1>Лабораторна робота №10</h1>
+  <h2>Робота з циклами в JavaScript</h2>
+  <p>Варіант 1. Натисніть кнопку завдання та введіть дані у вікні <code>prompt()</code>.
+     Результати виводяться на сторінку та в Developer Tools (<code>F12</code>) → вкладка <b>Console</b>.</p>
+  <ul>
+    <li>Завдання 1 — ромб із цифр розміру n</li>
+    <li>Завдання 2 — числовий ряд S = 1 + 1/2 + 1/3 + ... + 1/n та його сума</li>
+    <li>Завдання 3 — гра «Вгадай число» (від 1 до 20)</li>
+  </ul>
+  <div class="buttons">
+    <button id="task1">Завдання 1</button>
+    <button id="task2">Завдання 2</button>
+    <button id="task3">Завдання 3</button>
+    <button id="clear">Очистити</button>
+  </div>
+  <div id="output"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
